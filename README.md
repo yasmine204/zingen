@@ -15,6 +15,12 @@ Esse projeto foi desenvolvido com:
 - HTML
 - CSS
 
+## 🌐 Acesse o projeto
+
+Você pode visualizar o site publicado clicando no link abaixo:
+
+🔗 [Acessar página online](https://yasmine204.github.io/zingen/)
+
 ## 🎨 Interface no Figma
 
 Você pode visualizar o protótipo clicando no link abaixo:
